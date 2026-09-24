@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useRef, useState, type CSSProperties } from "react";
 import type { PointerEvent as ReactPointerEvent } from "react";
 import {
@@ -204,6 +206,7 @@ export default function Home() {
         </button>
         <nav aria-label="Primary navigation">
           <a href="#notes">Notes</a>
+          <Link href="/mental-models">Mental models</Link>
           <a href="#cv">CV</a>
         </nav>
       </header>
